@@ -1,8 +1,8 @@
-<img width="1600" height="1196" alt="image" src="https://github.com/user-attachments/assets/04547a7b-4470-45b5-b786-8fe3c7566624" /># EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** | | **Reg. No.:** | |
+
+| **Name:** | Navin Bala R| **Reg. No.:** | 26007292|
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 24/10/2026| **Batch / Section:** | |
 
 ---
 
